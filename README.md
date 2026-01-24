@@ -89,8 +89,8 @@ Currently working at **Neptron Technologies**, I focus on clean architecture, ma
 - 🌍 Portfolio:  
   https://ganeshpawaseportfolio.netlify.app
 
-- 📄 Resume:  
-  https://drive.google.com/file/d/1PMsyPmChIdZLp_s3bopUhH1VWtx3e2Ne/view
+- 📄 Resume:
+  https://drive.google.com/file/d/1R04qbYcD4BeV5y85C9JLUneVVDk93FvV/view?usp=sharing
 
 ---
 
