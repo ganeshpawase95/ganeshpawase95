@@ -102,14 +102,6 @@ Currently working at **Neptron Technologies**, I focus on clean architecture, ma
 
 ---
 
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ganeshpawase&show_icons=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ganeshpawase&layout=compact)
-![GitHub Streak](https://streak-stats.demolab.com/?user=ganeshpawase)
-
----
-
 ## 🎯 Career Focus
 
 - Enterprise & SaaS product development
