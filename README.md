@@ -57,7 +57,7 @@ VPS deployment · CI/CD · Domain configuration · Production support & maintena
 | Naukri Resume Automation | Automates authorized resume downloads for recruitment workflows | Recruitment automation |
 | ERPNext & Custom Frappe Apps | ERP implementation, customization and business application development | Frappe, ERPNext, Python |
 
-[Explore my portfolio →](https://ganeshpawaseportfolio.netlify.app)
+[Explore my portfolio →](https://ganesh-pawase.netlify.app)
 
 ## 🏗️ Architecture & Engineering
 
