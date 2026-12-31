@@ -4,7 +4,7 @@
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1100&color=10B981&center=true&vCenter=true&width=650&lines=Full-Stack+Software+Developer;Angular+%7C+ASP.NET+Core+Web+API;ERPNext+%7C+Frappe+%7C+Python;AI+%26+Business+Process+Automation;Building+Production-Ready+Solutions" alt="Full-stack development, ERP and automation" /></a>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=netlify&logoColor=white)](https://ganeshpawaseportfolio.netlify.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=netlify&logoColor=white)](https://ganesh-pawase.netlify.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ganeshpawase/)
 [![Resume](https://img.shields.io/badge/Resume-10B981?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1R04qbYcD4BeV5y85C9JLUneVVDk93FvV/view?usp=sharing)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:itsganeshpawase@gmail.com)
